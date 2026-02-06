@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Record Attendance — C3S Business School</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="images/c3s-logo.png" alt="C3S Business School Logo" class="logo">
+      </a>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="attendance.html" class="active">Attendance</a>
+        <a href="records.html">Records</a>
+        <a href="students.html">Students</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Record Attendance</h1>
+
+    <section class="card">
+      <h2>New Attendance Entry</h2>
+      <form id="attendanceForm">
+        <div class="form-row">
+          <label for="studentSelect">Student Name</label>
+          <select id="studentSelect" required>
+            <option value="">Loading students...</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="studentId">Student ID</label>
+          <input id="studentId" type="text" placeholder="Student ID" required>
+        </div>
+
+        <div class="form-row">
+          <label for="courseName">Course Name</label>
+          <select id="courseName" required>
+            <option value="">Select course</option>
+            <option>Business Analytics</option>
+            <option>Finance</option>
+            <option>Marketing</option>
+            <option>Human Resources</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="attendanceDate">Date</label>
+          <input id="attendanceDate" type="date" required>
+        </div>
+
+        <div class="form-row">
+          <label for="status">Attendance Status</label>
+          <select id="status" required>
+            <option value="Present">Present</option>
+            <option value="Absent">Absent</option>
+          </select>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Save Record</button>
+          <button type="button" id="clearForm" class="btn">Clear</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Saved Attendance Records</h2>
+      <div id="recordsContainer">
+        <table id="attendanceTable">
+          <thead>
+            <tr>
+              <th>Student</th>
+              <th>ID</th>
+              <th>Course</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <p id="noRecords" class="muted">No records yet.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <strong>C3S Business School</strong></p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>C3S Business School – Attendance Management System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="images/c3s-logo.png" alt="C3S Business School Logo" class="logo">
+      </a>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="active">Home</a>
+        <a href="attendance.html">Attendance</a>
+        <a href="records.html">Records</a>
+        <a href="students.html">Students</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Attendance Management for C3S Business School</h1>
+          <p class="lead">A simple, clean, and responsive attendance tool for lecturers and admin staff. No backend required — data stored locally in your browser.</p>
+          <a class="btn btn-primary" href="attendance.html">Record Attendance</a>
+        </div>
+        <div class="hero-image" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="intro container">
+      <h2>About C3S Attendance System</h2>
+      <p>This lightweight system helps track student attendance quickly using localStorage and a public students API. Designed with modern, professional aesthetics and responsive layout across devices.</p>
+      <ul class="features">
+        <li>Save, view, and filter attendance records</li>
+        <li>Beginner-friendly code and comments</li>
+      </ul>
+    </section>
+
+    <section class="quote container">
+      <h2>Quote of the moment</h2>
+      <blockquote class="quote-block">
+        <p id="quoteText">Loading quote...</p>
+        <footer id="quoteAuthor"></footer>
+      </blockquote>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <strong>C3S Business School</strong> — Attendance Management System</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
